@@ -1,0 +1,14 @@
+{
+  "name": "VoiceFollow",
+  "description": "تابع شخص لأي VC يدخله — زر على البروفايل يفعّل/يوقف المتابعة",
+  "authors": [
+    {
+      "name": "you",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_soundboard"
+  }
+}
